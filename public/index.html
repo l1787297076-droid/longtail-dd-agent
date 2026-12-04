@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail — Token Due-Diligence Agent</title>
+<style>
+  body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0b1220;color:#dbe4f0;margin:0;padding:36px 16px}
+  .wrap{max-width:880px;margin:0 auto}
+  h1{font-size:28px;margin:0 0 6px} h1 span{color:#7ee2c0}
+  .sub{color:#8fa5c4;margin:0 0 22px;line-height:1.6}
+  form{display:flex;gap:10px;flex-wrap:wrap}
+  input[type=text]{flex:1;min-width:260px;background:#101a2c;border:1px solid #2a3d63;color:#fff;border-radius:10px;padding:13px 16px;font-size:16px}
+  button{background:#7ee2c0;color:#06281e;border:0;border-radius:10px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer}
+  
+  button:disabled{opacity:.5;cursor:wait}
+  label.chk{display:flex;align-items:center;gap:7px;color:#8fa5c4;font-size:14px;width:100%}
+  #status{color:#8fa5c4;margin:16px 0;min-height:20px;font-size:14px}
+  #status .err{color:#ff9c9c}
+  #out iframe{width:100%;border:1px solid #1e2c47;border-radius:14px;background:#101a2c;overflow:hidden}
+  .examples{color:#8fa5c4;font-size:14px;margin-top:10px}
+  .examples a{color:#7ee2c0;cursor:pointer;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Token Due-Diligence <span>Agent</span></h1>
+  <p class="sub">Type a token name, symbol or contract address. The agent pulls CoinGecko market data,
+     price history, exchange liquidity and — for Solana tokens — on-chain holder concentration,
+     then writes a sourced due-diligence memo. Optionally, the memo's SHA-256 hash is anchored
+     in a Solana devnet Memo transaction.</p>
+  <form id="f">
+    <input type="text" id="q" placeholder="e.g. Jupiter, JUP, or JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN" autocomplete="off">
+    <button type="submit" id="go">Run due diligence</button>
+    <label class="chk"><input type="checkbox" id="anchor" checked> Anchor report hash on Solana devnet</label>
+  </form>
+  <p class="examples">Try:
+    <a data-q="Jupiter">Jupiter (JUP)</a> ·
+    <a data-q="dogwifhat">dogwifhat (WIF)</a> ·
+    <a data-q="michi">michi (MICHI, long-tail)</a> ·
+    <a data-q="Arbitrum">Arbitrum (ARB)</a>
+  </p>
+  <div id="status"></div>
+  <div id="out"></div>
+</div>
+<script>
+  const f = document.getElementById('f'), q = document.getElementById('q'),
+        go = document.getElementById('go'), st = document.getElementById('status'),
+        out = document.getElementById('out'), anchor = document.getElementById('anchor');
+  let running = false;
+  let activeFit = null; // the current memo iframe's resize handler (one at a time)
+  async function run(query) {
+    // One run at a time: the Run button disables itself, and the example
+    // links funnel through here too, so a fast double-click can no longer
+    // fire overlapping runs that trample each other (and the RPC quota).
+    if (!query || running) return;
+    running = true;
+    go.disabled = true;
+    st.textContent = 'Agent working…';
+    out.innerHTML = '';
+    try {
+      const res = await fetch('/api/dd?q=' + encodeURIComponent(query) + (anchor.checked ? '&anchor=1' : ''));
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      // NDJSON stream: live [n/7] progress lines, then the result object.
+      const reader = res.body.getReader();
+      const dec = new TextDecoder();
+      let buf = '', result = null;
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buf += dec.decode(value, { stream: true });
+        let nl;
+        while ((nl = buf.indexOf('\n')) >= 0) {
+          const line = buf.slice(0, nl).trim();
+          buf = buf.slice(nl + 1);
+          if (!line) continue;
+          const j = JSON.parse(line);
+          if (j.type === 'log') st.textContent = j.msg;
+          else if (j.type === 'result') result = j;
+          else if (j.type === 'error') throw new Error(j.error);
+        }
+      }
+      // Flush a trailing line that arrived without a final newline.
+      const tail = buf.trim();
+      if (tail) {
+        const j = JSON.parse(tail);
+        if (j.type === 'result') result = j;
+        else if (j.type === 'error') throw new Error(j.error);
+      }
+      if (!result) throw new Error('stream ended without a result');
+      const r = result.report;
+      let msg = 'Done — ' + r.token.name + ' (' + r.token.symbol + '), screening score ' +
+        r.screeningScore + '/100' + (r.coverage ? ' · data coverage ' + r.coverage.covered + '/' + r.coverage.total : '');
+      // Anchor outcomes are stated in the status line, never silently
+      // swallowed: success, pending and failure each get explicit text.
+      if (anchor.checked) {
+        if (r.anchor && r.anchor.anchored) msg += ' · anchored on Solana devnet: ' + r.anchor.signature;
+        else if (r.anchor && r.anchor.status === 'pending') msg += ' · anchor tx sent but UNCONFIRMED (signature ' + r.anchor.signature + ') — see Provenance in the memo';
+        else msg += ' · anchoring failed: ' + ((r.anchor && r.anchor.reason) || 'unknown reason') + ' (see Provenance in the memo)';
+      }
+      st.textContent = msg;
+      const frame = document.createElement('iframe');
+      frame.srcdoc = result.html;
+      // Auto-height to the memo content: one scrollbar (the page's) instead
+      // of the old nested iframe/page double scrollbar. Refit on window
+      // resize too — the height depends on the laid-out width, so a height
+      // measured once at load clipped the memo's tail after a resize.
+      // Two details: the height is reset to 0 before measuring (scrollHeight
+      // of an already-stretched frame can never shrink, so a widened window
+      // used to leave the frame stuck tall), and the resize listener is
+      // replaced per run instead of stacking one more closure every time.
+      const fit = () => {
+        try {
+          frame.style.height = '0px';
+          frame.style.height = frame.contentDocument.documentElement.scrollHeight + 'px';
+        } catch { /* keep default */ }
+      };
+      frame.addEventListener('load', fit);
+      if (activeFit) window.removeEventListener('resize', activeFit);
+      activeFit = fit;
+      window.addEventListener('resize', fit);
+      out.appendChild(frame);
+    } catch (e) {
+      st.innerHTML = '';
+      const span = document.createElement('span');
+      span.className = 'err';
+      span.textContent = 'Error: ' + e.message;
+      st.appendChild(span);
+    } finally { running = false; go.disabled = false; }
+  }
+  f.addEventListener('submit', (e) => { e.preventDefault(); run(q.value.trim()); });
+  document.querySelectorAll('.examples a').forEach(a =>
+    a.addEventListener('click', () => { q.value = a.dataset.q; run(a.dataset.q); }));
+</script>
+</body>
+</html>
