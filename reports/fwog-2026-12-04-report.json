@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-12-04T07:22:29.893Z",
+  "query": "FWOG",
+  "resolvedVia": "search",
+  "alternatives": [
+    "fwogs-strategy",
+    "based-fwog",
+    "baby-fwog"
+  ],
+  "token": {
+    "id": "fwog",
+    "name": "Fwog",
+    "symbol": "FWOG",
+    "marketCapRank": 1894,
+    "image": "https://coin-images.coingecko.com/coins/images/39453/small/fwog.png?1722318442",
+    "genesisDate": null,
+    "categories": [
+      "Solana Ecosystem",
+      "Meme",
+      "Frog-Themed",
+      "Solana Meme",
+      "Pump.fun Ecosystem",
+      "Binance Alpha Spotlight"
+    ],
+    "platforms": {
+      "solana": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump"
+    },
+    "homepage": "https://itsafwog.com"
+  },
+  "market": {
+    "priceUsd": 0.0027389,
+    "marketCapUsd": 2672003,
+    "fdvUsd": 2672003,
+    "volume24hUsd": 1097238,
+    "athUsd": 0.736315,
+    "athChangePct": -99.62803,
+    "athDate": "2024-11-13T16:40:53.000Z",
+    "circulatingSupply": 975548932.923273,
+    "totalSupply": 975548932.923273,
+    "maxSupply": 1000000000,
+    "change24hPct": -4.1664,
+    "change7dPct": -12.61829,
+    "change30dPct": -36.61124
+  },
+  "priceStats": {
+    "available": true,
+    "days": 91,
+    "startPrice": 0.0053757529916771685,
+    "endPrice": 0.002734100559985209,
+    "basis": "UTC daily closes from CoinGecko market_chart; returns measured by timestamp (7×24h / 30×24h lookback)",
+    "return7dPct": -11.2,
+    "return30dPct": -36.5,
+    "returnWindowPct": -49.1,
+    "annualizedVolatilityPct": 105.7,
+    "maxDrawdownPct": -62.5,
+    "avgDailyVolumeUsd": 1126921.2088054253
+  },
+  "liquidity": {
+    "available": true,
+    "marketsCount": 11,
+    "topVenues": [
+      {
+        "exchange": "LBank",
+        "pair": "FWOG/USDT",
+        "volumeUsd": 988219,
+        "sharePct": 90.2,
+        "spreadPct": 0.365,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "MEXC",
+        "pair": "FWOG/USDT",
+        "volumeUsd": 56187,
+        "sharePct": 5.1,
+        "spreadPct": 0.797,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Raydium",
+        "pair": "FWOG/SOL",
+        "volumeUsd": 41230,
+        "sharePct": 3.8,
+        "spreadPct": 0.603,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Kraken",
+        "pair": "FWOG/USD",
+        "volumeUsd": 9194,
+        "sharePct": 0.8,
+        "spreadPct": 1.487,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Meteora",
+        "pair": "FWOG/7GCIHGDB8F…W2HR",
+        "volumeUsd": 490,
+        "sharePct": 0,
+        "spreadPct": 0.691,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      }
+    ],
+    "topVenueSharePct": 90.2,
+    "top3VenueSharePct": 99.1,
+    "medianTopSpreadPct": 0.773,
+    "medianSpreadAllPct": 0.827,
+    "spreadExcludedVolumeSharePct": 0,
+    "flaggedExcludedVolumeSharePct": 0,
+    "poolVolume24hUsd": 1095615,
+    "volumeToMcapPct": 41,
+    "globalVolume24hUsd": 1097238,
+    "anomalyTickers": 1,
+    "staleTickers": 0,
+    "coingeckoFlaggedExcluded": 1,
+    "spreadFilterExcluded": 1,
+    "excludedFromHeadline": 2,
+    "trustedPoolSize": 9,
+    "poolFallback": false
+  },
+  "holders": {
+    "source": "Solana mainnet RPC (api.mainnet-beta.solana.com) getProgramAccounts full scan (dataSlice amounts) + getTokenSupply",
+    "mint": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump",
+    "totalSupply": 975548932.923273,
+    "accountsSampled": 20,
+    "totalAccounts": 212534,
+    "method": "program-accounts-scan",
+    "top1Share": 0.16706281532168027,
+    "top5Share": 0.35470668108161685,
+    "top10Share": 0.4858496452354254,
+    "top20Share": 0.5730029864440678,
+    "note": "Computed from a full scan of every token account for this mint. Largest accounts include exchange wallets, vesting/escrow, liquidity-pool vaults and program accounts; treat as an upper bound on individual-holder concentration."
+  },
+  "peers": {
+    "category": "Frog-Themed",
+    "categoryId": "frog-themed-coins",
+    "rows": [
+      {
+        "id": "kekius-maximus",
+        "symbol": "KEKIUS",
+        "name": "Kekius Maximus",
+        "marketCap": 3755969,
+        "price": 0.00375597,
+        "change7dPct": -10.7822,
+        "change30dPct": -15.8501,
+        "volumeToMcapPct": 59.76,
+        "isSelf": false
+      },
+      {
+        "id": "purple-pepe",
+        "symbol": "PURPE",
+        "name": "PURPLE PEPE",
+        "marketCap": 3143407,
+        "price": 0.00000747,
+        "change7dPct": -11.8176,
+        "change30dPct": -20.2998,
+        "volumeToMcapPct": 1.77,
+        "isSelf": false
+      },
+      {
+        "id": "apu-s-club",
+        "symbol": "APU",
+        "name": "Apu Apustaja",
+        "marketCap": 3090882,
+        "price": 0.00000915,
+        "change7dPct": 4.8869,
+        "change30dPct": -19.5895,
+        "volumeToMcapPct": 1.41,
+        "isSelf": false
+      },
+      {
+        "id": "pepefork",
+        "symbol": "PORK",
+        "name": "PepeFork",
+        "marketCap": 2843188,
+        "price": 6.758e-9,
+        "change7dPct": -26.8329,
+        "change30dPct": -33.4375,
+        "volumeToMcapPct": 0.46,
+        "isSelf": false
+      },
+      {
+        "id": "fwog",
+        "symbol": "FWOG",
+        "name": "Fwog",
+        "marketCap": 2667176,
+        "price": 0.00273403,
+        "change7dPct": -12.5576,
+        "change30dPct": -36.4258,
+        "volumeToMcapPct": 41.09,
+        "isSelf": true
+      },
+      {
+        "id": "based-pepe",
+        "symbol": "PEPE",
+        "name": "Based Pepe",
+        "marketCap": 1535820,
+        "price": 3.651e-9,
+        "change7dPct": -12.4895,
+        "change30dPct": -41.6564,
+        "volumeToMcapPct": 0.13,
+        "isSelf": false
+      },
+      {
+        "id": "peipeicoin-vip",
+        "symbol": "PEIPEI",
+        "name": "PeiPei",
+        "marketCap": 1191248,
+        "price": 2.832e-9,
+        "change7dPct": -6.4329,
+        "change30dPct": -25.8039,
+        "volumeToMcapPct": 0.47,
+        "isSelf": false
+      },
+      {
+        "id": "hoppy-meme",
+        "symbol": "HOPPY",
+        "name": "Hoppy",
+        "marketCap": 825417,
+        "price": 0.00000196,
+        "change7dPct": 9.5851,
+        "change30dPct": -8.8297,
+        "volumeToMcapPct": 4.29,
+        "isSelf": false
+      },
+      {
+        "id": "wall-street-pepe",
+        "symbol": "WEPE",
+        "name": "Wall Street Pepe",
+        "marketCap": 716098,
+        "price": 0.00000368,
+        "change7dPct": -10.8393,
+        "change30dPct": -32.2156,
+        "volumeToMcapPct": 3.39,
+        "isSelf": false
+      },
+      {
+        "id": "toby-toadgod",
+        "symbol": "TOBY",
+        "name": "Toby ToadGod",
+        "marketCap": 622092,
+        "price": 1.646e-9,
+        "change7dPct": -12.396,
+        "change30dPct": -26.9273,
+        "volumeToMcapPct": 0.08,
+        "isSelf": false
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "warn",
+      "code": "DEEP_DRAWDOWN_ATH",
+      "title": "Trading far below all-time high",
+      "evidence": "-99.6% vs ATH of $0.7363 (2024-11-13)."
+    },
+    {
+      "severity": "warn",
+      "code": "VENUE_CONCENTRATION",
+      "title": "Volume concentrated on one venue",
+      "evidence": "LBank accounts for 90.2% of trusted-pool ticker volume."
+    },
+    {
+      "severity": "info",
+      "code": "ANOMALY_TICKERS",
+      "title": "CoinGecko flags anomalous tickers",
+      "evidence": "1 ticker(s) marked is_anomaly by CoinGecko (possible wash/inflated volume)."
+    },
+    {
+      "severity": "info",
+      "code": "HOLDER_CONCENTRATION_MODERATE",
+      "title": "Moderate holder concentration",
+      "evidence": "Top 10 Solana accounts hold 48.6% of supply (top 1: 16.7%)."
+    }
+  ],
+  "screeningScore": 78,
+  "scoreDetail": {
+    "score": 78,
+    "rawScore": 78,
+    "cap": 100,
+    "capped": false,
+    "capReasons": [],
+    "complete": true
+  },
+  "coverage": {
+    "items": {
+      "priceHistory": true,
+      "marketData": true,
+      "liquidity": true,
+      "holders": true,
+      "peers": true
+    },
+    "covered": 5,
+    "total": 5,
+    "holdersApplicable": true,
+    "derivativeMissing": 0
+  },
+  "sources": [
+    {
+      "name": "CoinGecko search / contract lookup",
+      "detail": "resolved \"FWOG\" → fwog via search",
+      "at": "2026-12-04T07:22:09.012Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}",
+      "detail": "market data, supply, platforms, categories",
+      "at": "2026-12-04T07:22:09.013Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/market_chart?days=90",
+      "detail": "2161 price points",
+      "at": "2026-12-04T07:22:09.641Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/tickers",
+      "detail": "11 tickers aggregated",
+      "at": "2026-12-04T07:22:09.878Z"
+    },
+    {
+      "name": "Solana mainnet RPC",
+      "detail": "Solana mainnet RPC (api.mainnet-beta.solana.com) getProgramAccounts full scan (dataSlice amounts) + getTokenSupply",
+      "at": "2026-12-04T07:22:27.263Z"
+    },
+    {
+      "name": "CoinGecko /coins/markets?category=frog-themed-coins",
+      "detail": "peer set for category \"Frog-Themed\" (narrowest of 4 candidate categories, 144 coins in the fetched page)",
+      "at": "2026-12-04T07:22:29.891Z"
+    }
+  ],
+  "gaps": [],
+  "anchor": {
+    "anchored": true,
+    "status": "finalized",
+    "signature": "5SwNEVWUtMzK1PJH86offPdP1eSZD3zLLanbBS8PyEWHpdnTEnzvzNGZY2vu6gjMogSqEg1jgxzfCHL9bby2X8pn",
+    "cluster": "devnet",
+    "explorer": "https://explorer.solana.com/tx/5SwNEVWUtMzK1PJH86offPdP1eSZD3zLLanbBS8PyEWHpdnTEnzvzNGZY2vu6gjMogSqEg1jgxzfCHL9bby2X8pn?cluster=devnet",
+    "memo": "longtail-dd sha256:3d2b512043030a14675ad222f9f569881220d8b7e99684279d71731c8674b29d fwog"
+  },
+  "reportHash": "sha256:3d2b512043030a14675ad222f9f569881220d8b7e99684279d71731c8674b29d"
+}

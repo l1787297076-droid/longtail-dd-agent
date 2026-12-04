@@ -1,0 +1,344 @@
+{
+  "generatedAt": "2026-12-04T07:20:22.045Z",
+  "query": "Arbitrum",
+  "resolvedVia": "search",
+  "alternatives": [
+    "aarna-atv111-arbitrum",
+    "makerdao-arbitrum-nova-dai-bridge-arbitrum-nova",
+    "runblox-arbitrum"
+  ],
+  "token": {
+    "id": "arbitrum",
+    "name": "Arbitrum",
+    "symbol": "ARB",
+    "marketCapRank": 73,
+    "image": "https://coin-images.coingecko.com/coins/images/16547/small/arb.jpg?1721358242",
+    "genesisDate": null,
+    "categories": [
+      "Smart Contract Platform",
+      "Arbitrum Ecosystem",
+      "Ethereum Ecosystem",
+      "Arbitrum Nova Ecosystem",
+      "Layer 2 (L2)",
+      "eGirl Capital Portfolio",
+      "Rollup",
+      "Alameda Research Portfolio",
+      "Pantera Capital Portfolio",
+      "GMCI Layer 2 Index",
+      "GMCI 30 Index",
+      "GMCI Index",
+      "Polychain Capital Portfolio",
+      "Made in USA",
+      "Governance"
+    ],
+    "platforms": {
+      "arbitrum-one": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "arbitrum-nova": "0xf823c3cd3cebe0a1fa952ba88dc9eef8e0bf46ad",
+      "ethereum": "0xb50721bcf8d664c30412cfbc6cf7a15145234ad1"
+    },
+    "homepage": "https://arbitrum.io/"
+  },
+  "market": {
+    "priceUsd": 0.118478,
+    "marketCapUsd": 829072480,
+    "fdvUsd": 1184783555,
+    "volume24hUsd": 155601472,
+    "athUsd": 2.39,
+    "athChangePct": -95.04333,
+    "athDate": "2024-01-12T04:29:59.000Z",
+    "circulatingSupply": 6997670388,
+    "totalSupply": 10000000000,
+    "maxSupply": 10000000000,
+    "change24hPct": 2.98441,
+    "change7dPct": 0.43619,
+    "change30dPct": -25.98396
+  },
+  "priceStats": {
+    "available": true,
+    "days": 91,
+    "startPrice": 0.1791890424297102,
+    "endPrice": 0.11845365236218375,
+    "basis": "UTC daily closes from CoinGecko market_chart; returns measured by timestamp (7×24h / 30×24h lookback)",
+    "return7dPct": 4.5,
+    "return30dPct": -25.4,
+    "returnWindowPct": -33.9,
+    "annualizedVolatilityPct": 104.7,
+    "maxDrawdownPct": -52.7,
+    "avgDailyVolumeUsd": 206108592.09925544
+  },
+  "liquidity": {
+    "available": true,
+    "marketsCount": 198,
+    "topVenues": [
+      {
+        "exchange": "FameEX",
+        "pair": "ARB/USDT",
+        "volumeUsd": 26208916,
+        "sharePct": 15.8,
+        "spreadPct": 0.085,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Binance",
+        "pair": "ARB/USDT",
+        "volumeUsd": 12464753,
+        "sharePct": 7.5,
+        "spreadPct": 0.168,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Bitazza",
+        "pair": "ARB/THB",
+        "volumeUsd": 12076304,
+        "sharePct": 7.3,
+        "spreadPct": 0.483,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "BloFin",
+        "pair": "ARB/USDT",
+        "volumeUsd": 7909512,
+        "sharePct": 4.8,
+        "spreadPct": 0.421,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Uniswap V3 (Arbitrum One)",
+        "pair": "0X912CE591…6548/0X82AF4944…BAB1",
+        "volumeUsd": 7848189,
+        "sharePct": 4.7,
+        "spreadPct": 0.603,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      }
+    ],
+    "topVenueSharePct": 15.8,
+    "top3VenueSharePct": 30.6,
+    "medianTopSpreadPct": 0.168,
+    "medianSpreadAllPct": 0.168,
+    "spreadExcludedVolumeSharePct": 10.2,
+    "flaggedExcludedVolumeSharePct": 3.9,
+    "poolVolume24hUsd": 165625373,
+    "volumeToMcapPct": 19.98,
+    "globalVolume24hUsd": 155601472,
+    "anomalyTickers": 28,
+    "staleTickers": 2,
+    "coingeckoFlaggedExcluded": 28,
+    "spreadFilterExcluded": 2,
+    "excludedFromHeadline": 30,
+    "trustedPoolSize": 168,
+    "poolFallback": false
+  },
+  "holders": {
+    "unavailable": true,
+    "reason": "token has no Solana mint in CoinGecko platform data; CoinGecko does not publish holder distribution for other chains"
+  },
+  "peers": {
+    "category": "Rollup",
+    "categoryId": "rollup",
+    "rows": [
+      {
+        "id": "arbitrum",
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "marketCap": 829072480,
+        "price": 0.118478,
+        "change7dPct": 0.1777,
+        "change30dPct": -25.5786,
+        "volumeToMcapPct": 18.77,
+        "isSelf": true
+      },
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "marketCap": 247351637,
+        "price": 0.03128718,
+        "change7dPct": -0.8076,
+        "change30dPct": -26.3675,
+        "volumeToMcapPct": 188.08,
+        "isSelf": false
+      },
+      {
+        "id": "optimism",
+        "symbol": "OP",
+        "name": "Optimism",
+        "marketCap": 166111853,
+        "price": 0.072514,
+        "change7dPct": 0.9324,
+        "change30dPct": -34.5609,
+        "volumeToMcapPct": 40.53,
+        "isSelf": false
+      },
+      {
+        "id": "immutable-x",
+        "symbol": "IMX",
+        "name": "Immutable",
+        "marketCap": 78225895,
+        "price": 0.086488,
+        "change7dPct": -8.2381,
+        "change30dPct": -27.2841,
+        "volumeToMcapPct": 9.56,
+        "isSelf": false
+      },
+      {
+        "id": "nervos-network",
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "marketCap": 43949751,
+        "price": 0.00087867,
+        "change7dPct": 4.1555,
+        "change30dPct": -23.0094,
+        "volumeToMcapPct": 112.89,
+        "isSelf": false
+      },
+      {
+        "id": "altlayer",
+        "symbol": "ALT",
+        "name": "AltLayer",
+        "marketCap": 32506459,
+        "price": 0.00414159,
+        "change7dPct": -7.6985,
+        "change30dPct": -27.0091,
+        "volumeToMcapPct": 26.05,
+        "isSelf": false
+      },
+      {
+        "id": "hermez-network-token",
+        "symbol": "HEZ",
+        "name": "Hermez Network",
+        "marketCap": 32212621,
+        "price": 2.91,
+        "change7dPct": -2.7622,
+        "change30dPct": -10.6111,
+        "volumeToMcapPct": 0.42,
+        "isSelf": false
+      },
+      {
+        "id": "openledger-2",
+        "symbol": "OPEN",
+        "name": "OpenLedger",
+        "marketCap": 25588561,
+        "price": 0.073697,
+        "change7dPct": -8.3534,
+        "change30dPct": -14.566,
+        "volumeToMcapPct": 26.9,
+        "isSelf": false
+      },
+      {
+        "id": "pha",
+        "symbol": "PHA",
+        "name": "PHALA",
+        "marketCap": 23697135,
+        "price": 0.02724736,
+        "change7dPct": -9.348,
+        "change30dPct": -27.2866,
+        "volumeToMcapPct": 56.16,
+        "isSelf": false
+      },
+      {
+        "id": "cartesi",
+        "symbol": "CTSI",
+        "name": "Cartesi",
+        "marketCap": 18048674,
+        "price": 0.01882555,
+        "change7dPct": -9.0702,
+        "change30dPct": -28.8736,
+        "volumeToMcapPct": 9.13,
+        "isSelf": false
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "warn",
+      "code": "DEEP_DRAWDOWN_ATH",
+      "title": "Trading far below all-time high",
+      "evidence": "-95.0% vs ATH of $2.39 (2024-01-12)."
+    },
+    {
+      "severity": "warn",
+      "code": "ANOMALY_TICKERS",
+      "title": "CoinGecko flags anomalous tickers",
+      "evidence": "28 ticker(s) marked is_anomaly by CoinGecko (possible wash/inflated volume)."
+    },
+    {
+      "severity": "info",
+      "code": "STALE_TICKERS",
+      "title": "CoinGecko flags stale tickers",
+      "evidence": "2 ticker(s) marked is_stale by CoinGecko were excluded from the trusted pool — stale quotes are not live liquidity."
+    }
+  ],
+  "screeningScore": 80,
+  "scoreDetail": {
+    "score": 80,
+    "rawScore": 80,
+    "cap": 80,
+    "capped": false,
+    "capReasons": [
+      "holder data not verified"
+    ],
+    "complete": false
+  },
+  "coverage": {
+    "items": {
+      "priceHistory": true,
+      "marketData": true,
+      "liquidity": true,
+      "holders": false,
+      "peers": true
+    },
+    "covered": 4,
+    "total": 5,
+    "holdersApplicable": false,
+    "derivativeMissing": 0
+  },
+  "sources": [
+    {
+      "name": "CoinGecko search / contract lookup",
+      "detail": "resolved \"Arbitrum\" → arbitrum via search",
+      "at": "2026-12-04T07:20:19.123Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}",
+      "detail": "market data, supply, platforms, categories",
+      "at": "2026-12-04T07:20:19.123Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/market_chart?days=90",
+      "detail": "2161 price points",
+      "at": "2026-12-04T07:20:19.618Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/tickers",
+      "detail": "198 tickers aggregated",
+      "at": "2026-12-04T07:20:20.221Z"
+    },
+    {
+      "name": "CoinGecko /coins/markets?category=rollup",
+      "detail": "peer set for category \"Rollup\" (narrowest of 3 candidate categories, 27 coins in the fetched page)",
+      "at": "2026-12-04T07:20:22.044Z"
+    }
+  ],
+  "gaps": [
+    "Holder concentration: token has no Solana mint in CoinGecko platform data; CoinGecko does not publish holder distribution for other chains"
+  ],
+  "anchor": {
+    "anchored": true,
+    "status": "finalized",
+    "signature": "4h5tVkVZ8jvUvZSkj4yBt6vJY7z7gjbEoWXtuQWb8gwEfVxsxmfxNBuauHJjmhNSnaGTy37N3FJBTXRAQATeqXXt",
+    "cluster": "devnet",
+    "explorer": "https://explorer.solana.com/tx/4h5tVkVZ8jvUvZSkj4yBt6vJY7z7gjbEoWXtuQWb8gwEfVxsxmfxNBuauHJjmhNSnaGTy37N3FJBTXRAQATeqXXt?cluster=devnet",
+    "memo": "longtail-dd sha256:39c9ff78027c2e16a10b83a1e3dbf449c4df7584a2a0e267396d27ac2b40f5ea arbitrum"
+  },
+  "reportHash": "sha256:39c9ff78027c2e16a10b83a1e3dbf449c4df7584a2a0e267396d27ac2b40f5ea"
+}

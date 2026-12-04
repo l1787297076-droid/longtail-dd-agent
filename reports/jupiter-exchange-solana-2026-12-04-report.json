@@ -1,0 +1,333 @@
+{
+  "generatedAt": "2026-12-04T07:20:06.322Z",
+  "query": "Jupiter",
+  "resolvedVia": "search",
+  "alternatives": [
+    "solv-protocol-solvbtc-jupiter",
+    "jupiter",
+    "jupiter-cat"
+  ],
+  "token": {
+    "id": "jupiter-exchange-solana",
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "marketCapRank": 76,
+    "image": "https://coin-images.coingecko.com/coins/images/34188/small/jup.png?1704266489",
+    "genesisDate": null,
+    "categories": [
+      "Decentralized Exchange (DEX)",
+      "Exchange-based Tokens",
+      "Decentralized Finance (DeFi)",
+      "Perpetuals",
+      "Solana Ecosystem",
+      "Launchpad",
+      "GMCI DeFi Index",
+      "Dex Aggregator",
+      "GMCI Index",
+      "Made in USA",
+      "Unichain Ecosystem"
+    ],
+    "platforms": {
+      "solana": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "unichain": "0xbe51a5e8fa434f09663e8fb4cce79d0b2381afad"
+    },
+    "homepage": null
+  },
+  "market": {
+    "priceUsd": 0.23229,
+    "marketCapUsd": 771056385,
+    "fdvUsd": 1593854697,
+    "volume24hUsd": 70163156,
+    "athUsd": 2,
+    "athChangePct": -88.38557,
+    "athDate": "2024-01-31T07:02:47.000Z",
+    "circulatingSupply": 3319369204.37,
+    "totalSupply": 6861485487.29272,
+    "maxSupply": 10000000000,
+    "change24hPct": 6.2312,
+    "change7dPct": -6.4153,
+    "change30dPct": -7.38861
+  },
+  "priceStats": {
+    "available": true,
+    "days": 91,
+    "startPrice": 0.22107423341168456,
+    "endPrice": 0.23214643679632552,
+    "basis": "UTC daily closes from CoinGecko market_chart; returns measured by timestamp (7×24h / 30×24h lookback)",
+    "return7dPct": -1.7,
+    "return30dPct": -7.3,
+    "returnWindowPct": 5,
+    "annualizedVolatilityPct": 108.1,
+    "maxDrawdownPct": -42,
+    "avgDailyVolumeUsd": 72910904.38151017
+  },
+  "liquidity": {
+    "available": true,
+    "marketsCount": 172,
+    "topVenues": [
+      {
+        "exchange": "Binance",
+        "pair": "JUP/USDT",
+        "volumeUsd": 5111359,
+        "sharePct": 10.1,
+        "spreadPct": 0.043,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "BloFin",
+        "pair": "JUP/USDT",
+        "volumeUsd": 4739386,
+        "sharePct": 9.4,
+        "spreadPct": 0.303,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Meteora",
+        "pair": "JUP/SOL",
+        "volumeUsd": 2654381,
+        "sharePct": 5.3,
+        "spreadPct": 0.603,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "BTCC",
+        "pair": "JUP/USDT",
+        "volumeUsd": 2555665,
+        "sharePct": 5.1,
+        "spreadPct": 0.086,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Orca",
+        "pair": "JUP/SOL",
+        "volumeUsd": 2331378,
+        "sharePct": 4.6,
+        "spreadPct": 0.604,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      }
+    ],
+    "topVenueSharePct": 10.1,
+    "top3VenueSharePct": 24.8,
+    "medianTopSpreadPct": 0.172,
+    "medianSpreadAllPct": 0.215,
+    "spreadExcludedVolumeSharePct": 28.2,
+    "flaggedExcludedVolumeSharePct": 2,
+    "poolVolume24hUsd": 50438278,
+    "volumeToMcapPct": 6.54,
+    "globalVolume24hUsd": 70163156,
+    "anomalyTickers": 17,
+    "staleTickers": 7,
+    "coingeckoFlaggedExcluded": 23,
+    "spreadFilterExcluded": 7,
+    "excludedFromHeadline": 30,
+    "trustedPoolSize": 142,
+    "poolFallback": false
+  },
+  "holders": {
+    "unavailable": true,
+    "reason": "Solana RPC did not return holder data (largest-accounts @ api.mainnet-beta.solana.com: RPC getTokenLargestAccounts: HTTP 429 — {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"T; largest-accounts @ solana-rpc.publicnode.com: RPC getTokenSupply: HTTP 403 — {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed ; program-accounts-scan @ api.mainnet-beta.solana.com: holder scan aborted: response exceeded 64 MB cap (mint has too many accounts for a full sc; program-accounts-scan @ solana-rpc.publicnode.com: RPC getProgramAccounts: HTTP 403)"
+  },
+  "peers": {
+    "category": "Dex Aggregator",
+    "categoryId": "dex-aggregator",
+    "rows": [
+      {
+        "id": "jupiter-exchange-solana",
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "marketCap": 770596954,
+        "price": 0.232152,
+        "change7dPct": -7.0561,
+        "change30dPct": -6.787,
+        "volumeToMcapPct": 9.09,
+        "isSelf": true
+      },
+      {
+        "id": "1inch",
+        "symbol": "1INCH",
+        "name": "1INCH",
+        "marketCap": 72714259,
+        "price": 0.051733,
+        "change7dPct": -12.2123,
+        "change30dPct": -36.4465,
+        "volumeToMcapPct": 25.82,
+        "isSelf": false
+      },
+      {
+        "id": "lcx",
+        "symbol": "LCX",
+        "name": "LCX",
+        "marketCap": 25040871,
+        "price": 0.0260853,
+        "change7dPct": -15.7373,
+        "change30dPct": -35.1132,
+        "volumeToMcapPct": 0.7,
+        "isSelf": false
+      },
+      {
+        "id": "swftcoin",
+        "symbol": "SWFTC",
+        "name": "SWFTCOIN",
+        "marketCap": 20159884,
+        "price": 0.00201599,
+        "change7dPct": -8.6664,
+        "change30dPct": -18.3921,
+        "volumeToMcapPct": 2.07,
+        "isSelf": false
+      },
+      {
+        "id": "home",
+        "symbol": "HOME",
+        "name": "HOME",
+        "marketCap": 18444097,
+        "price": 0.00421499,
+        "change7dPct": -1.0842,
+        "change30dPct": -22.9951,
+        "volumeToMcapPct": 15.72,
+        "isSelf": false
+      },
+      {
+        "id": "definitive",
+        "symbol": "EDGE",
+        "name": "Definitive",
+        "marketCap": 18230944,
+        "price": 0.066193,
+        "change7dPct": -7.5019,
+        "change30dPct": -11.6934,
+        "volumeToMcapPct": 7.2,
+        "isSelf": false
+      },
+      {
+        "id": "cetus-protocol",
+        "symbol": "CETUS",
+        "name": "Cetus Protocol",
+        "marketCap": 14097216,
+        "price": 0.01447482,
+        "change7dPct": -8.0726,
+        "change30dPct": -28.4952,
+        "volumeToMcapPct": 25.28,
+        "isSelf": false
+      },
+      {
+        "id": "dolomite",
+        "symbol": "DOLO",
+        "name": "Dolomite",
+        "marketCap": 8873331,
+        "price": 0.01703811,
+        "change7dPct": -4.9217,
+        "change30dPct": -26.5623,
+        "volumeToMcapPct": 44.78,
+        "isSelf": false
+      },
+      {
+        "id": "joe",
+        "symbol": "JOE",
+        "name": "JOE",
+        "marketCap": 8361394,
+        "price": 0.018289,
+        "change7dPct": -12.5528,
+        "change30dPct": -34.7993,
+        "volumeToMcapPct": 49.25,
+        "isSelf": false
+      },
+      {
+        "id": "hera-finance",
+        "symbol": "HERA",
+        "name": "Hera Finance",
+        "marketCap": 6803055,
+        "price": 1.47,
+        "change7dPct": -4.7504,
+        "change30dPct": -21.9657,
+        "volumeToMcapPct": 0.42,
+        "isSelf": false
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "info",
+      "code": "ANOMALY_TICKERS",
+      "title": "CoinGecko flags anomalous tickers",
+      "evidence": "17 ticker(s) marked is_anomaly by CoinGecko (possible wash/inflated volume)."
+    },
+    {
+      "severity": "info",
+      "code": "STALE_TICKERS",
+      "title": "CoinGecko flags stale tickers",
+      "evidence": "7 ticker(s) marked is_stale by CoinGecko were excluded from the trusted pool — stale quotes are not live liquidity."
+    }
+  ],
+  "screeningScore": 80,
+  "scoreDetail": {
+    "score": 80,
+    "rawScore": 96,
+    "cap": 80,
+    "capped": true,
+    "capReasons": [
+      "holder data not verified"
+    ],
+    "complete": false
+  },
+  "coverage": {
+    "items": {
+      "priceHistory": true,
+      "marketData": true,
+      "liquidity": true,
+      "holders": false,
+      "peers": true
+    },
+    "covered": 4,
+    "total": 5,
+    "holdersApplicable": true,
+    "derivativeMissing": 0
+  },
+  "sources": [
+    {
+      "name": "CoinGecko search / contract lookup",
+      "detail": "resolved \"Jupiter\" → jupiter-exchange-solana via search",
+      "at": "2026-12-04T07:19:30.556Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}",
+      "detail": "market data, supply, platforms, categories",
+      "at": "2026-12-04T07:19:30.557Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/market_chart?days=90",
+      "detail": "2161 price points",
+      "at": "2026-12-04T07:19:31.179Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/tickers",
+      "detail": "172 tickers aggregated",
+      "at": "2026-12-04T07:19:31.845Z"
+    },
+    {
+      "name": "CoinGecko /coins/markets?category=dex-aggregator",
+      "detail": "peer set for category \"Dex Aggregator\" (narrowest of 6 candidate categories, 35 coins in the fetched page)",
+      "at": "2026-12-04T07:20:06.321Z"
+    }
+  ],
+  "gaps": [
+    "Holder concentration (Solana): Solana RPC did not return holder data (largest-accounts @ api.mainnet-beta.solana.com: RPC getTokenLargestAccounts: HTTP 429 — {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"T; largest-accounts @ solana-rpc.publicnode.com: RPC getTokenSupply: HTTP 403 — {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed ; program-accounts-scan @ api.mainnet-beta.solana.com: holder scan aborted: response exceeded 64 MB cap (mint has too many accounts for a full sc; program-accounts-scan @ solana-rpc.publicnode.com: RPC getProgramAccounts: HTTP 403)"
+  ],
+  "anchor": {
+    "anchored": true,
+    "status": "finalized",
+    "signature": "5szzGPUzZGFqTTgLLD8jdAZhP69yFC8Amvevd1u32hLGuirquNVZcwEEm78CZw3vmb5DTjG91DpMvFz1iYquxsXY",
+    "cluster": "devnet",
+    "explorer": "https://explorer.solana.com/tx/5szzGPUzZGFqTTgLLD8jdAZhP69yFC8Amvevd1u32hLGuirquNVZcwEEm78CZw3vmb5DTjG91DpMvFz1iYquxsXY?cluster=devnet",
+    "memo": "longtail-dd sha256:3989bab6c33d675d269d3e920daf09df587197a50fb391c0b428231b47709cba jupiter-exchange-solana"
+  },
+  "reportHash": "sha256:3989bab6c33d675d269d3e920daf09df587197a50fb391c0b428231b47709cba"
+}

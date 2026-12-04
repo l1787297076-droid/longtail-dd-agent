@@ -1,0 +1,328 @@
+{
+  "generatedAt": "2026-12-04T07:22:01.469Z",
+  "query": "michi",
+  "resolvedVia": "search",
+  "alternatives": [
+    "michicoin"
+  ],
+  "token": {
+    "id": "michi",
+    "name": "michi",
+    "symbol": "MICHI",
+    "marketCapRank": 1978,
+    "image": "https://coin-images.coingecko.com/coins/images/102172383/small/michi.png?1773197540",
+    "genesisDate": null,
+    "categories": [
+      "Solana Ecosystem",
+      "Meme",
+      "Solana Meme",
+      "Cat-Themed",
+      "Pump.fun Ecosystem"
+    ],
+    "platforms": {
+      "solana": "AywAYdNJnSLSXwKWYxDciPjqGRnwp4iZdQptuuQTpump"
+    },
+    "homepage": "https://michi.meme/"
+  },
+  "market": {
+    "priceUsd": 0.00240277,
+    "marketCapUsd": 2402769,
+    "fdvUsd": 2402769,
+    "volume24hUsd": 36499,
+    "athUsd": 0.00493736,
+    "athChangePct": -51.33493,
+    "athDate": "2026-08-25T18:24:50.000Z",
+    "circulatingSupply": 999999999,
+    "totalSupply": 999999999,
+    "maxSupply": 1000000000,
+    "change24hPct": 6.61101,
+    "change7dPct": -6.73028,
+    "change30dPct": 16.16242
+  },
+  "priceStats": {
+    "available": true,
+    "days": 91,
+    "startPrice": 0.0035930323426543475,
+    "endPrice": 0.002402701637041756,
+    "basis": "UTC daily closes from CoinGecko market_chart; returns measured by timestamp (7×24h / 30×24h lookback)",
+    "return7dPct": -4.8,
+    "return30dPct": 19.7,
+    "returnWindowPct": -33.1,
+    "annualizedVolatilityPct": 142.2,
+    "maxDrawdownPct": -58,
+    "avgDailyVolumeUsd": 38002.10347796062
+  },
+  "liquidity": {
+    "available": true,
+    "marketsCount": 3,
+    "topVenues": [
+      {
+        "exchange": "KCEX",
+        "pair": "MICHI/USDT",
+        "volumeUsd": 27427,
+        "sharePct": 75.1,
+        "spreadPct": 2.257,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "PumpSwap",
+        "pair": "MICHI/SOL",
+        "volumeUsd": 9043,
+        "sharePct": 24.8,
+        "spreadPct": 0.606,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      },
+      {
+        "exchange": "Raydium (CLMM)",
+        "pair": "MICHI/EPJFWDD5AU…DT1V",
+        "volumeUsd": 29,
+        "sharePct": 0.1,
+        "spreadPct": 0.611,
+        "trustScore": null,
+        "isAnomaly": false,
+        "isStale": false
+      }
+    ],
+    "topVenueSharePct": 75.1,
+    "top3VenueSharePct": 100,
+    "medianTopSpreadPct": 0.611,
+    "medianSpreadAllPct": 0.611,
+    "spreadExcludedVolumeSharePct": 75.1,
+    "flaggedExcludedVolumeSharePct": 0,
+    "poolVolume24hUsd": 36499,
+    "volumeToMcapPct": 1.52,
+    "globalVolume24hUsd": 36499,
+    "anomalyTickers": 0,
+    "staleTickers": 0,
+    "coingeckoFlaggedExcluded": 0,
+    "spreadFilterExcluded": 1,
+    "excludedFromHeadline": 0,
+    "trustedPoolSize": 3,
+    "poolFallback": true
+  },
+  "holders": {
+    "source": "Solana mainnet RPC (api.mainnet-beta.solana.com) getProgramAccounts full scan (dataSlice amounts) + getTokenSupply",
+    "mint": "AywAYdNJnSLSXwKWYxDciPjqGRnwp4iZdQptuuQTpump",
+    "totalSupply": 999988426.707639,
+    "accountsSampled": 20,
+    "totalAccounts": 5574,
+    "method": "program-accounts-scan",
+    "top1Share": 0.7096657274017418,
+    "top5Share": 0.7790838432958492,
+    "top10Share": 0.8207145978461958,
+    "top20Share": 0.8542971967186458,
+    "note": "Computed from a full scan of every token account for this mint. Largest accounts include exchange wallets, vesting/escrow, liquidity-pool vaults and program accounts; treat as an upper bound on individual-holder concentration."
+  },
+  "peers": {
+    "category": "Cat-Themed",
+    "categoryId": "cat-themed-coins",
+    "rows": [
+      {
+        "id": "pumpstop",
+        "symbol": "XCAT",
+        "name": "PUMPSTOP",
+        "marketCap": 2915337,
+        "price": 2.92,
+        "change7dPct": -67.5129,
+        "change30dPct": null,
+        "volumeToMcapPct": 0,
+        "isSelf": false
+      },
+      {
+        "id": "catecoin",
+        "symbol": "CATE",
+        "name": "CateCoin",
+        "marketCap": 2877659,
+        "price": 5.1392e-8,
+        "change7dPct": -1.462,
+        "change30dPct": -22.4945,
+        "volumeToMcapPct": 0.13,
+        "isSelf": false
+      },
+      {
+        "id": "wen-4",
+        "symbol": "WEN",
+        "name": "Wen",
+        "marketCap": 2696100,
+        "price": 0.00000371,
+        "change7dPct": -4.2761,
+        "change30dPct": -32.3172,
+        "volumeToMcapPct": 5.9,
+        "isSelf": false
+      },
+      {
+        "id": "tsuki",
+        "symbol": "TSUKI",
+        "name": "Tsuki",
+        "marketCap": 2601113,
+        "price": 0.0027402,
+        "change7dPct": -17.9318,
+        "change30dPct": -6.9535,
+        "volumeToMcapPct": 1.51,
+        "isSelf": false
+      },
+      {
+        "id": "michi",
+        "symbol": "MICHI",
+        "name": "michi",
+        "marketCap": 2402728,
+        "price": 0.00240273,
+        "change7dPct": -7.2564,
+        "change30dPct": 16.2956,
+        "volumeToMcapPct": 1.52,
+        "isSelf": true
+      },
+      {
+        "id": "bundle-cat",
+        "symbol": "BUN",
+        "name": "Bundle Cat",
+        "marketCap": 2246311,
+        "price": 0.01090692,
+        "change7dPct": -19.5661,
+        "change30dPct": -64.8989,
+        "volumeToMcapPct": 51.49,
+        "isSelf": false
+      },
+      {
+        "id": "lmeow-2",
+        "symbol": "LMEOW",
+        "name": "lmeow",
+        "marketCap": 1790156,
+        "price": 0.00179016,
+        "change7dPct": 50.4105,
+        "change30dPct": -8.84,
+        "volumeToMcapPct": 27.55,
+        "isSelf": false
+      },
+      {
+        "id": "crocat",
+        "symbol": "CROCAT",
+        "name": "CROCAT",
+        "marketCap": 1690213,
+        "price": 0.00169021,
+        "change7dPct": -20.0043,
+        "change30dPct": -57.0667,
+        "volumeToMcapPct": 0.19,
+        "isSelf": false
+      },
+      {
+        "id": "nacho-the-kat",
+        "symbol": "NACHO",
+        "name": "Nacho the Kat",
+        "marketCap": 1608677,
+        "price": 0.00000487,
+        "change7dPct": -11.7006,
+        "change30dPct": -51.6789,
+        "volumeToMcapPct": 0.07,
+        "isSelf": false
+      },
+      {
+        "id": "commander-vrax-2",
+        "symbol": "VRAX",
+        "name": "Commander Vrax",
+        "marketCap": 1593117,
+        "price": 0.00173473,
+        "change7dPct": -12.4424,
+        "change30dPct": -56.511,
+        "volumeToMcapPct": 75.53,
+        "isSelf": false
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "warn",
+      "code": "VENUE_CONCENTRATION",
+      "title": "Volume concentrated on one venue",
+      "evidence": "KCEX accounts for 75.1% of unfiltered (fallback) pool ticker volume."
+    },
+    {
+      "severity": "warn",
+      "code": "SPREAD_FILTER_HEAVY",
+      "title": "Many venues excluded for wide spreads",
+      "evidence": "1 of 3 tickers (33.3% of venues, 75.1% of ticker volume) would have been dropped by the >2% spread filter but were kept — the trusted pool fell back to all tickers — most of this token's quoted volume sits on venues too wide to clear genuine flow."
+    },
+    {
+      "severity": "info",
+      "code": "POOL_FALLBACK",
+      "title": "Trusted-pool filter fell back to all tickers",
+      "evidence": "Fewer than 3 tickers passed the anomaly/stale/spread filters, so the liquidity figures in this memo use every ticker unfiltered — a lower-quality reading than a trusted-pool one."
+    },
+    {
+      "severity": "high",
+      "code": "HOLDER_CONCENTRATION",
+      "title": "Holder concentration is high",
+      "evidence": "Top 10 Solana accounts hold 82.1% of supply (top 1: 71.0%). Includes exchange/escrow wallets — see memo note."
+    }
+  ],
+  "screeningScore": 62,
+  "scoreDetail": {
+    "score": 62,
+    "rawScore": 62,
+    "cap": 100,
+    "capped": false,
+    "capReasons": [],
+    "complete": true
+  },
+  "coverage": {
+    "items": {
+      "priceHistory": true,
+      "marketData": true,
+      "liquidity": true,
+      "holders": true,
+      "peers": true
+    },
+    "covered": 5,
+    "total": 5,
+    "holdersApplicable": true,
+    "derivativeMissing": 0
+  },
+  "sources": [
+    {
+      "name": "CoinGecko search / contract lookup",
+      "detail": "resolved \"michi\" → michi via search",
+      "at": "2026-12-04T07:21:44.327Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}",
+      "detail": "market data, supply, platforms, categories",
+      "at": "2026-12-04T07:21:44.327Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/market_chart?days=90",
+      "detail": "2161 price points",
+      "at": "2026-12-04T07:21:44.881Z"
+    },
+    {
+      "name": "CoinGecko /coins/{id}/tickers",
+      "detail": "3 tickers aggregated",
+      "at": "2026-12-04T07:21:45.114Z"
+    },
+    {
+      "name": "Solana mainnet RPC",
+      "detail": "Solana mainnet RPC (api.mainnet-beta.solana.com) getProgramAccounts full scan (dataSlice amounts) + getTokenSupply",
+      "at": "2026-12-04T07:21:58.662Z"
+    },
+    {
+      "name": "CoinGecko /coins/markets?category=cat-themed-coins",
+      "detail": "peer set for category \"Cat-Themed\" (narrowest of 3 candidate categories, 250 coins in the fetched page)",
+      "at": "2026-12-04T07:22:01.468Z"
+    }
+  ],
+  "gaps": [
+    "Liquidity: fewer than 3 tickers passed the anomaly/stale/spread filters, so headline liquidity stats use ALL tickers (trusted-pool filter fell back; treat volume figures as unfiltered)."
+  ],
+  "anchor": {
+    "anchored": true,
+    "status": "finalized",
+    "signature": "zdBUFXHnfstqYF8tr3SYv2YHd5TXT7tgtF9Ur6Y3VdXsBfwSEnMbQBv7YA6yLRTsVJoc4PiZQn2CvFLECyanHih",
+    "cluster": "devnet",
+    "explorer": "https://explorer.solana.com/tx/zdBUFXHnfstqYF8tr3SYv2YHd5TXT7tgtF9Ur6Y3VdXsBfwSEnMbQBv7YA6yLRTsVJoc4PiZQn2CvFLECyanHih?cluster=devnet",
+    "memo": "longtail-dd sha256:7332b0a48f9f38a522fd1a6ab04e079ac7130cf471d5aba291477bb425da2453 michi"
+  },
+  "reportHash": "sha256:7332b0a48f9f38a522fd1a6ab04e079ac7130cf471d5aba291477bb425da2453"
+}
