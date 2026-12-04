@@ -1,0 +1,5 @@
+.env
+node_modules/
+*.keypair.json
+keypair.json
+.DS_Store
